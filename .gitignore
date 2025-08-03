@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env
+env/
+venv/
+.venv/
+
+.idea/
+.vscode/
+*.log
+
+*.sqlite3
+*.db
+
+.DS_Store
+Thumbs.db
+
+output.csv
+extracted_data.csv
+
+# Streamlit cache
+.streamlit/
+
+# Jupyter notebooks
+*.ipynb_checkpoints/
